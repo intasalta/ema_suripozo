@@ -1,3 +1,3 @@
 ﻿fecha,temp_media,temp_max,hora_max,temp_min,hora_min,hum_media,hum_max,hum_min,presion_med,lluvia_mm,lluvia_max_intensidad,rad_solar_max,et_mm,viento_med,rafaga_max,hora_rafaga,dir_dom,grados_calor,grados_frio,registros
 2026-12-21,35.9,40.0,17:00,30.4,08:45,52.4,75.0,38.0,961.2,0.0,0.0,971.0,3.06,12.4,23.8,14:10,NNE,0.0,4.5,288
-2026-12-22,38.0,42.5,15:45,30.9,07:45,40.3,57.0,30.0,955.4,0.0,0.0,896.0,2.66,12.5,25.6,19:30,NNE,0.0,6.4,245
+2026-12-22,38.0,42.5,15:45,30.9,07:45,40.3,57.0,30.0,955.4,0.0,0.0,896.0,2.66,12.4,25.6,19:30,NNE,0.0,6.4,246
