@@ -50,8 +50,13 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add current.json archive_cache.json datos_diarios.* ecowitt_diario.* \
-                  downld02.* downld08.* NOAAMO.TXT NOAAYR.TXT informes.json *.pdf || true
+          shopt -s nullglob
+          FILES=(current.json archive_cache.json datos_diarios.* ecowitt_diario.* downld02.* downld08.* NOAAMO.TXT NOAAYR.TXT informes.json *.pdf)
+          for f in "${FILES[@]}"; do
+            if [ -f "$f" ]; then
+              git add -- "$f"
+            fi
+          done
           if git diff --staged --quiet; then
             echo "No hay cambios nuevos para commitear."
           else
