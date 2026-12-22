@@ -1,0 +1,19 @@
+{
+  "folder": "suri_pozo",
+  "authorize": "13TK28",
+  "device_id": "SUVGQkRoVzJXQW1ObTZWVjJLNTZ4dz09",
+  "share_id": "219632",
+  "name": "Suri Pozo Olleros",
+  "short_name": "Suri Pozo",
+  "organization": "Eco Desarrollo Salta S.A. / Olmedo Agropecuaria S.A.",
+  "city": "Olleros",
+  "province": "Salta",
+  "location_label": "Olleros, Anta, Salta",
+  "latitude": -25.100656,
+  "longitude": -64.225711,
+  "elevation_m": 408,
+  "model": "Ecowitt (Estación Automática)",
+  "gateway_type": "Ecowitt Share",
+  "ecowitt_url": "https://www.ecowitt.net/home/share?authorize=13TK28&device_id=SUVGQkRoVzJXQW1ObTZWVjJLNTZ4dz09",
+  "notes": "En el relevamiento inicial se observó que entre 15:15 y 15:40 solo actualizaba presión en la tabla diaria mientras los sensores exteriores figuraban '-', aunque las tarjetas en vivo sí reportaban datos."
+}
