@@ -1,7 +1,7 @@
 {
-  "ts": 1798014900,
+  "ts": 1798015800,
   "station_date": "23/12/2026",
-  "station_time": "05:35",
+  "station_time": "05:50",
   "source": "ecowitt_share",
   "share_id": "219632",
   "temp_out": 31.2,
@@ -14,7 +14,7 @@
   "temp_in": null,
   "hum_in": null,
   "wind_speed": 22.0,
-  "wind_speed_10m": 20.1,
+  "wind_speed_10m": 22.0,
   "wind_gust_10m": 23.8,
   "wind_deg": 38,
   "wind_dir": "NE",
@@ -49,15 +49,15 @@
   "hi_monthly_humidity": 99.0,
   "low_yearly_humidity": 23.0,
   "hi_yearly_humidity": 99.0,
-  "low_barometer": 953.9,
-  "low_barometer_time": "04:55",
+  "low_barometer": 953.8,
+  "low_barometer_time": "05:45",
   "hi_barometer": 957.9,
   "hi_barometer_time": "00:10",
-  "low_monthly_barometer": 953.9,
+  "low_monthly_barometer": 953.8,
   "hi_monthly_barometer": 975.5,
   "hi_wind_speed": 27.7,
   "hi_monthly_wind_speed": 42.1,
   "hi_yearly_wind_speed": 180.0,
   "sensor_alerts": [],
-  "generated_at": "2026-12-23 05:45:55"
+  "generated_at": "2026-12-23 06:00:59"
 }
