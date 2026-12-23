@@ -60,6 +60,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No hay cambios nuevos para commitear."
           else
-            git commit -m "Auto: Actualización Ecowitt Suri Pozo Olleros (Eco Desarrollo / Olmedo)"
+            git commit -m "Auto: Actualización Ecowitt Suri Pozo Olleros (Olmedo Agropecuaria)"
             git push
           fi
