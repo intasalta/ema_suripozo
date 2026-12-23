@@ -3,7 +3,7 @@
 Proyecto independiente listo para publicar en GitHub Pages con actualización automática desde **Ecowitt.net (enlace compartido público, sin necesidad de API keys ni login)**.
 
 - **Estación:** Suri Pozo Olleros (`suri_pozo`)
-- **Organización:** Eco Desarrollo Salta S.A. / Olmedo Agropecuaria S.A.
+- **Organización:** Olmedo Agropecuaria S.A.
 - **Ubicación:** Olleros, Anta, Salta (Lat -25.100656 | Long -64.225711, Altitud: 408 msnm)
 - **Ecowitt Share ID:** `219632`
 - **Modelo / Gateway:** Ecowitt (Estación Automática)

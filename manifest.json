@@ -1,5 +1,5 @@
 {
-  "name": "Tiempo Suri Pozo - Eco Desarrollo / Olmedo",
+  "name": "Tiempo Suri Pozo - Olmedo Agropecuaria",
   "short_name": "Suri Pozo",
   "start_url": "./tiempo_hoy.html",
   "scope": "./",
@@ -7,7 +7,7 @@
   "orientation": "portrait",
   "background_color": "#090d16",
   "theme_color": "#090d16",
-  "description": "Estación Meteorológica Automática Suri Pozo Olleros - Eco Desarrollo / Olmedo (Olleros, Anta, Salta)",
+  "description": "Estación Meteorológica Automática Suri Pozo Olleros - Olmedo Agropecuaria (Olleros, Anta, Salta)",
   "icons": [
     {
       "src": "./icono_app.png",

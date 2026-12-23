@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-generar_pdf_noaa.py - Estaciones Meteorológicas Automáticas Ecowitt (Eco Desarrollo Salta / Olmedo)
+generar_pdf_noaa.py - Estaciones Meteorológicas Automáticas Ecowitt (Olmedo Agropecuaria S.A.)
 Convierte el reporte mensual NOAA (NOAAPRMO.TXT / NOAAMO.TXT)
 en un informe PDF institucional encolumnado y estilizado en 1 página A4 Landscape.
 También actualiza el archivo historial 'informes.json'.
@@ -51,7 +51,7 @@ def load_station_cfg(base_dir=None):
             return json.load(f)
     return {
         "name": "Estación Ecowitt",
-        "organization": "Eco Desarrollo Salta S.A. / Olmedo Agropecuaria S.A.",
+        "organization": "Olmedo Agropecuaria S.A.",
         "location_label": "Salta, Argentina",
         "elevation_m": None,
         "model": "Ecowitt",
@@ -144,7 +144,7 @@ def generar_pdf(data, output_pdf_path, cfg=None):
         cfg = load_station_cfg(os.path.dirname(os.path.abspath(output_pdf_path)))
 
     station_name = cfg.get('name', data['station_name'])
-    org_name = cfg.get('organization', 'Eco Desarrollo Salta S.A. / Olmedo Agropecuaria S.A.')
+    org_name = cfg.get('organization', 'Olmedo Agropecuaria S.A.')
     location_label = cfg.get('location_label') or f"{data['city']}, {data['state']}".strip(', ')
     model_name = cfg.get('model', 'Ecowitt')
     share_id = cfg.get('share_id', '')

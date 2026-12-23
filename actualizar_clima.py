@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 actualizar_clima.py - Sincronizador Ecowitt (enlace compartido público)
-Estaciones Meteorológicas Automáticas - Eco Desarrollo Salta S.A. / Olmedo Agropecuaria S.A.
+Estaciones Meteorológicas Automáticas - Olmedo Agropecuaria S.A.
 
 Descarga datos desde la API pública compartida de Ecowitt (sin requerir API keys privadas)
 y genera los mismos archivos compatibles con el tablero web de referencia:
@@ -1090,7 +1090,7 @@ def save_daily_files(daily_map, cfg):
     style_and_save_xlsx(
         df,
         BASE_DIR / "datos_diarios.xlsx",
-        f"Historial Diario Acumulado - {cfg['name']} ({cfg.get('organization', 'Eco Desarrollo Salta / Olmedo')})"
+        f"Historial Diario Acumulado - {cfg['name']} ({cfg.get('organization', 'Olmedo Agropecuaria S.A.')})"
     )
     return days_sorted
 
