@@ -1,3 +1,4 @@
 ﻿Time,Outdoor,,,,,Solar and UVI,,Rainfall,,,,,,,,Wind,,,,Pressure,
 Time,Temperature(℃),Feels Like(℃),Dew Point(℃),Humidity(%),VPD(kPa),Solar(W/m²),UVI,Rain Rate(mm/hr),Daily(mm),Event(mm),Hourly(mm),24 Hours(mm),Weekly(mm),Monthly(mm),Yearly(mm),Wind Speed(km/h),Wind Gust(km/h),Wind Direction(º),10-minute Average Wind Direction(º),Relative(hPa),Absolute(hPa)
 2026-12-24 00:00,36.3,39.0,19.7,38,-,0.0,0,0.0,0.0,0.0,0.0,-,0.0,26.9,903.8,10.1,22.0,22,-,953.2,953.2
+2026-12-24 00:05,36.2,38.9,19.7,38,-,0.0,0,0.0,0.0,0.0,0.0,-,0.0,26.9,903.8,13.8,29.5,18,-,953.4,953.4
