@@ -8179,12 +8179,12 @@
     "lluvia_max_intensidad": 13.2,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 7.1,
+    "viento_med": 6.9,
     "rafaga_max": 27.7,
     "hora_rafaga": "02:15",
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 1.8,
-    "registros": 59
+    "registros": 62
   }
 ]
