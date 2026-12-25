@@ -8174,17 +8174,17 @@
     "hum_media": 90.0,
     "hum_max": 96.0,
     "hum_min": 75.0,
-    "presion_med": 959.4,
+    "presion_med": 959.3,
     "lluvia_mm": 2.4,
     "lluvia_max_intensidad": 13.2,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 7.6,
+    "viento_med": 7.3,
     "rafaga_max": 27.7,
     "hora_rafaga": "02:15",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 1.6,
-    "registros": 53
+    "grados_frio": 1.7,
+    "registros": 56
   }
 ]
