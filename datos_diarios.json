@@ -8212,12 +8212,12 @@
   },
   {
     "fecha": "2026-12-27",
-    "temp_media": 23.0,
+    "temp_media": 23.1,
     "temp_max": 28.9,
     "hora_max": "14:50",
     "temp_min": 17.9,
     "hora_min": "04:45",
-    "hum_media": 66.6,
+    "hum_media": 66.5,
     "hum_max": 90.0,
     "hum_min": 39.0,
     "presion_med": 970.4,
@@ -8230,7 +8230,7 @@
     "hora_rafaga": "12:30",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 4.0,
-    "registros": 242
+    "grados_frio": 4.1,
+    "registros": 245
   }
 ]
