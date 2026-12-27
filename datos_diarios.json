@@ -8223,14 +8223,14 @@
     "presion_med": 971.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 58.0,
-    "et_mm": 0.03,
+    "rad_solar_max": 74.0,
+    "et_mm": 0.04,
     "viento_med": 3.6,
     "rafaga_max": 11.2,
     "hora_rafaga": "04:20",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 0.2,
-    "registros": 101
+    "registros": 104
   }
 ]
