@@ -8217,7 +8217,7 @@
     "hora_max": "00:00",
     "temp_min": 18.0,
     "hora_min": "04:20",
-    "hum_media": 85.8,
+    "hum_media": 85.9,
     "hum_max": 90.0,
     "hum_min": 77.0,
     "presion_med": 971.0,
@@ -8228,9 +8228,9 @@
     "viento_med": 3.1,
     "rafaga_max": 11.2,
     "hora_rafaga": "04:20",
-    "dir_dom": "W",
+    "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 0.2,
-    "registros": 53
+    "registros": 56
   }
 ]
