@@ -8220,17 +8220,17 @@
     "hum_media": 86.7,
     "hum_max": 90.0,
     "hum_min": 77.0,
-    "presion_med": 971.0,
+    "presion_med": 971.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 24.0,
+    "rad_solar_max": 28.0,
     "et_mm": 0.01,
-    "viento_med": 3.5,
+    "viento_med": 3.6,
     "rafaga_max": 11.2,
     "hora_rafaga": "04:20",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 0.2,
-    "registros": 89
+    "registros": 92
   }
 ]
