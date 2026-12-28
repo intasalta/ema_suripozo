@@ -8246,14 +8246,14 @@
     "presion_med": 967.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 84.0,
-    "et_mm": 0.03,
-    "viento_med": 2.3,
+    "rad_solar_max": 120.0,
+    "et_mm": 0.05,
+    "viento_med": 2.4,
     "rafaga_max": 7.2,
     "hora_rafaga": "03:45",
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 1.0,
-    "registros": 95
+    "registros": 98
   }
 ]
