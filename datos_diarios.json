@@ -8238,12 +8238,12 @@
     "temp_media": 22.0,
     "temp_max": 22.7,
     "hora_max": "00:00",
-    "temp_min": 21.3,
-    "hora_min": "02:55",
-    "hum_media": 81.3,
+    "temp_min": 21.2,
+    "hora_min": "03:20",
+    "hum_media": 81.5,
     "hum_max": 87.0,
     "hum_min": 78.0,
-    "presion_med": 968.0,
+    "presion_med": 967.9,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8254,6 +8254,6 @@
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 0.5,
-    "registros": 38
+    "registros": 41
   }
 ]
