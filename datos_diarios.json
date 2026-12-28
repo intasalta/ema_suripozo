@@ -8236,24 +8236,24 @@
   {
     "fecha": "2026-12-28",
     "temp_media": 21.4,
-    "temp_max": 22.7,
-    "hora_max": "00:00",
+    "temp_max": 22.8,
+    "hora_max": "08:35",
     "temp_min": 20.6,
     "hora_min": "04:20",
-    "hum_media": 83.0,
+    "hum_media": 82.8,
     "hum_max": 87.0,
-    "hum_min": 78.0,
+    "hum_min": 76.0,
     "presion_med": 967.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 150.0,
-    "et_mm": 0.08,
-    "viento_med": 2.5,
+    "rad_solar_max": 232.0,
+    "et_mm": 0.11,
+    "viento_med": 2.6,
     "rafaga_max": 9.4,
     "hora_rafaga": "08:10",
-    "dir_dom": "W",
+    "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 1.1,
-    "registros": 101
+    "registros": 104
   }
 ]
