@@ -8235,12 +8235,12 @@
   },
   {
     "fecha": "2026-12-28",
-    "temp_media": 26.2,
+    "temp_media": 26.3,
     "temp_max": 33.4,
     "hora_max": "16:00",
     "temp_min": 20.6,
     "hora_min": "04:20",
-    "hum_media": 62.8,
+    "hum_media": 62.6,
     "hum_max": 87.0,
     "hum_min": 40.0,
     "presion_med": 965.1,
@@ -8253,7 +8253,7 @@
     "hora_rafaga": "16:00",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 6.4,
-    "registros": 240
+    "grados_frio": 6.5,
+    "registros": 243
   }
 ]
