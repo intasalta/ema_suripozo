@@ -8235,15 +8235,15 @@
   },
   {
     "fecha": "2026-12-28",
-    "temp_media": 21.6,
+    "temp_media": 21.5,
     "temp_max": 22.7,
     "hora_max": "00:00",
     "temp_min": 20.6,
     "hora_min": "04:20",
-    "hum_media": 82.6,
+    "hum_media": 82.8,
     "hum_max": 87.0,
     "hum_min": 78.0,
-    "presion_med": 967.5,
+    "presion_med": 967.4,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8254,6 +8254,6 @@
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 0.7,
-    "registros": 62
+    "registros": 65
   }
 ]
