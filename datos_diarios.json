@@ -8240,20 +8240,20 @@
     "hora_max": "16:00",
     "temp_min": 20.6,
     "hora_min": "04:20",
-    "hum_media": 62.6,
+    "hum_media": 62.4,
     "hum_max": 87.0,
     "hum_min": 40.0,
-    "presion_med": 965.1,
+    "presion_med": 965.0,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 964.0,
     "et_mm": 4.45,
-    "viento_med": 4.9,
+    "viento_med": 5.0,
     "rafaga_max": 18.4,
     "hora_rafaga": "16:00",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 6.5,
-    "registros": 243
+    "grados_frio": 6.6,
+    "registros": 246
   }
 ]
