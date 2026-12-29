@@ -8263,10 +8263,10 @@
     "hora_max": "00:00",
     "temp_min": 21.8,
     "hora_min": "03:30",
-    "hum_media": 82.7,
+    "hum_media": 82.9,
     "hum_max": 90.0,
     "hum_min": 70.0,
-    "presion_med": 961.5,
+    "presion_med": 961.4,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8277,6 +8277,6 @@
     "dir_dom": "NW",
     "grados_calor": 0.0,
     "grados_frio": 0.6,
-    "registros": 53
+    "registros": 56
   }
 ]
