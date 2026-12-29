@@ -8240,7 +8240,7 @@
     "hora_max": "16:00",
     "temp_min": 20.6,
     "hora_min": "04:20",
-    "hum_media": 62.0,
+    "hum_media": 61.9,
     "hum_max": 87.0,
     "hum_min": 40.0,
     "presion_med": 964.9,
@@ -8253,7 +8253,7 @@
     "hora_rafaga": "16:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 6.9,
-    "registros": 252
+    "grados_frio": 7.0,
+    "registros": 255
   }
 ]
