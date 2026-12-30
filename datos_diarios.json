@@ -8263,7 +8263,7 @@
     "hora_max": "14:55",
     "temp_min": 21.7,
     "hora_min": "07:25",
-    "hum_media": 63.7,
+    "hum_media": 64.0,
     "hum_max": 92.0,
     "hum_min": 46.0,
     "presion_med": 959.0,
@@ -8276,8 +8276,8 @@
     "hora_rafaga": "11:35",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 7.1,
-    "registros": 236
+    "grados_frio": 7.2,
+    "registros": 238
   },
   {
     "fecha": "2026-12-30",
@@ -8300,6 +8300,6 @@
     "dir_dom": "N",
     "grados_calor": 0.0,
     "grados_frio": 0.5,
-    "registros": 54
+    "registros": 57
   }
 ]
