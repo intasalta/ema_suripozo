@@ -8289,7 +8289,7 @@
     "hum_media": 87.2,
     "hum_max": 89.0,
     "hum_min": 84.0,
-    "presion_med": 956.6,
+    "presion_med": 956.7,
     "lluvia_mm": 25.6,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -8300,6 +8300,6 @@
     "dir_dom": "N",
     "grados_calor": 0.0,
     "grados_frio": 0.5,
-    "registros": 78
+    "registros": 81
   }
 ]
