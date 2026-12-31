@@ -1,7 +1,7 @@
 {
-  "ts": 1798751100,
+  "ts": 1798752000,
   "station_date": "31/12/2026",
-  "station_time": "18:05",
+  "station_time": "18:20",
   "source": "ecowitt_share",
   "share_id": "219632",
   "temp_out": 22.1,
@@ -49,8 +49,8 @@
   "hi_monthly_humidity": 99.0,
   "low_yearly_humidity": 23.0,
   "hi_yearly_humidity": 99.0,
-  "low_barometer": 968.7,
-  "low_barometer_time": "17:50",
+  "low_barometer": 968.5,
+  "low_barometer_time": "18:15",
   "hi_barometer": 976.6,
   "hi_barometer_time": "09:40",
   "low_monthly_barometer": 953.1,
@@ -61,5 +61,5 @@
   "sensor_alerts": [
     "La última lectura de tabla solo registró presión barométrica; se muestran los últimos valores exteriores válidos."
   ],
-  "generated_at": "2026-12-31 18:15:39"
+  "generated_at": "2026-12-31 18:30:55"
 }
