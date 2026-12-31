@@ -8281,15 +8281,15 @@
   },
   {
     "fecha": "2026-12-30",
-    "temp_media": 27.6,
+    "temp_media": 27.5,
     "temp_max": 32.5,
     "hora_max": "11:30",
     "temp_min": 24.2,
     "hora_min": "08:00",
-    "hum_media": 71.0,
+    "hum_media": 70.9,
     "hum_max": 92.0,
     "hum_min": 50.0,
-    "presion_med": 961.2,
+    "presion_med": 961.3,
     "lluvia_mm": 25.6,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 929.0,
@@ -8300,6 +8300,6 @@
     "dir_dom": "S",
     "grados_calor": 0.0,
     "grados_frio": 4.0,
-    "registros": 198
+    "registros": 201
   }
 ]
