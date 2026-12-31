@@ -1,7 +1,7 @@
 {
-  "ts": 1798702500,
+  "ts": 1798703400,
   "station_date": "31/12/2026",
-  "station_time": "04:35",
+  "station_time": "04:50",
   "source": "ecowitt_share",
   "share_id": "219632",
   "temp_out": 21.9,
@@ -18,8 +18,8 @@
   "wind_gust_10m": 0.0,
   "wind_deg": 225,
   "wind_dir": "SW",
-  "bar": 973.0,
-  "bar_abs": 973.0,
+  "bar": 973.2,
+  "bar_abs": 973.2,
   "bar_trend": "Estable",
   "rain_day": 0.0,
   "rain_rate": 0.0,
@@ -61,5 +61,5 @@
   "sensor_alerts": [
     "La última lectura de tabla solo registró presión barométrica; se muestran los últimos valores exteriores válidos."
   ],
-  "generated_at": "2026-12-31 04:45:41"
+  "generated_at": "2026-12-31 05:01:05"
 }
