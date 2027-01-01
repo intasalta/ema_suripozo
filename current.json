@@ -1,7 +1,7 @@
 {
-  "ts": 1798794300,
+  "ts": 1798795200,
   "station_date": "01/01/2027",
-  "station_time": "06:05",
+  "station_time": "06:20",
   "source": "ecowitt_share",
   "share_id": "219632",
   "temp_out": 22.1,
@@ -34,9 +34,9 @@
   "sunrise": "06:30",
   "sunset": "20:11",
   "low_outside_temp": 22.1,
-  "low_outside_temp_time": "06:05",
+  "low_outside_temp_time": "06:20",
   "hi_outside_temp": 22.1,
-  "hi_outside_temp_time": "06:05",
+  "hi_outside_temp_time": "06:20",
   "low_monthly_outside_temp": 22.1,
   "hi_monthly_outside_temp": 22.1,
   "low_yearly_outside_temp": 22.1,
@@ -61,5 +61,5 @@
   "sensor_alerts": [
     "La última lectura de tabla solo registró presión barométrica; se muestran los últimos valores exteriores válidos."
   ],
-  "generated_at": "2027-01-01 06:15:42"
+  "generated_at": "2027-01-01 06:30:49"
 }
