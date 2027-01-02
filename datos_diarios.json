@@ -8358,17 +8358,17 @@
     "hum_media": 79.2,
     "hum_max": 84.0,
     "hum_min": 76.0,
-    "presion_med": 970.0,
+    "presion_med": 970.1,
     "lluvia_mm": 0.5,
     "lluvia_max_intensidad": 3.0,
     "rad_solar_max": 572.0,
-    "et_mm": 0.26,
-    "viento_med": 4.8,
+    "et_mm": 0.35,
+    "viento_med": 4.3,
     "rafaga_max": 11.2,
     "hora_rafaga": "08:55",
     "dir_dom": "SSE",
     "grados_calor": 0.0,
-    "grados_frio": 0.2,
-    "registros": 116
+    "grados_frio": 0.3,
+    "registros": 119
   }
 ]
