@@ -8332,7 +8332,7 @@
     "hora_max": "21:50",
     "temp_min": 26.5,
     "hora_min": "21:50",
-    "hum_media": 73.2,
+    "hum_media": 73.1,
     "hum_max": 74.0,
     "hum_min": 73.0,
     "presion_med": 969.7,
@@ -8340,12 +8340,12 @@
     "lluvia_max_intensidad": 1.2,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 3.5,
+    "viento_med": 3.6,
     "rafaga_max": 3.6,
     "hora_rafaga": "21:50",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 0.1,
-    "registros": 266
+    "grados_frio": 0.2,
+    "registros": 269
   }
 ]
